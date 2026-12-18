@@ -1,5 +1,6 @@
 """Optional print version, run from this directory."""
 
+import sys
 from pathlib import Path
 from subprocess import run
 
@@ -7,6 +8,9 @@ files = (
     "result ghost fold contacts density passage bridges average bulk response comparison"
 ).split()
 output = "proof.pdf"
+if "--cut" in sys.argv:
+    files = "cut potential residual cut-average".split()
+    output = "cut.pdf"
 src = [Path(f + ".md").read_text() for f in files]
 run(
     [

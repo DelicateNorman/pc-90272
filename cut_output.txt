@@ -1,0 +1,17 @@
+Additional author checks for the single-cut bound. Python 3.12.3, assertions enabled.
+
+python3 -B cut_check.py
+5 conditioned sets; 8 cuts; 2 contacts
+9 conditioned sets; 27 cuts; 4 contacts
+18 conditioned sets; 88 cuts; 5 contacts
+
+python3 -B schur_check.py
+688 Gram matrices; 1109 columns from unselected vertices; 0 above H
+r exponents 1/14 -5/14 mean 1/28 variance 2/35 radius 3/70
+
+python3 -B cut_controls.py
+rejected: pinning the boundary of a deleted component
+rejected: omitted second orientation
+5 conditioned sets; 8 cuts; 2 contacts
+rejected: propagation in the full graph instead of the residual graph
+rejected: undersized matrix bound
