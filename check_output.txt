@@ -1,0 +1,26 @@
+Author checks only, Python 3.12.3. The theorem uses no finite test as a premise.
+
+python3 -B current_check.py
+1 sites; 1 fields; 1 component tests; 1 strict
+3 sites; 0 fields; 12 component tests; 0 strict
+3 sites; 1 fields; 12 component tests; 3 strict
+4 sites; 2 fields; 32 component tests; 4 strict
+4 sites; 2 fields; 32 component tests; 4 strict
+
+python3 -B graph_check.py
+972 exact conditional contact expectations
+10169 nonempty inverse families; 8297 need outside; 6 max bridges
+
+python3 -B geometry_check.py
+6396 targets, integer and half-integer reflections
+27 exact pair comparisons; 27 strict
+mean 1/44 radius 3/110 response 2/55 floor and packing checks
+
+python3 -B controls.py
+rejected: missing ghost contacts
+rejected: one ratio with two fields
+rejected: removing positive even currents
+rejected: missing contact factor
+972 exact conditional contact expectations
+rejected: unique reversal
+rejected: wrong fold
